@@ -11,7 +11,7 @@
 
 *A full analytical pipeline that identifies **88% of churning customers** before they leave, enabling a retention program with an **~8× ROI** on campaign spend.*
 
-&nbsp;·&nbsp; **[Full Notebook →](notebook/notebook.ipynb)** &nbsp;·&nbsp; **[Dataset →](https://www.kaggle.com/datasets/adammaus/predicting-churn-for-bank-customers)**
+**[Live Demo →](https://bank-churn-predictor-w.streamlit.app)** &nbsp;·&nbsp; **[Full Notebook →](notebook/notebook.ipynb)** &nbsp;·&nbsp; **[Dataset →](https://www.kaggle.com/datasets/adammaus/predicting-churn-for-bank-customers)**
 
 </div>
 
